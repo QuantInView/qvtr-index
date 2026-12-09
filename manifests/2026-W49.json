@@ -1,0 +1,24 @@
+{
+ "week": "2026-W49",
+ "through": "2026-12-04",
+ "generated_utc": "2026-12-09T07:12:37.391Z",
+ "status": "hypothetical back-calculation frozen",
+ "public": {
+  "qvtr_daily.csv": "fc5f80d60242f171fdcdc1ece10b51c835b810a65138569831dc6333afbb69e8",
+  "cards/2026-W49.md": "90d84fb7300f66bbc0d9b6eb75d26128f51116d9f0b8702e1f839a4d58a1a827"
+ },
+ "private_hashes": {
+  "qvtr_weights.csv": "50a97ca8a7a841d35de904c39d01035647221537b7c3c3017ab6358590d987fb",
+  "qvtr_events.csv": "d038142e40d4794b3441e2e0f797d88f18e7dd86bb659289ccf9cc71bd5be6f4",
+  "state.json": "d692afedd2240f3283363f29c6342ac194b9d2881f176cc49c462021554c44f3"
+ },
+ "rulebook_sha256": "c07425082fc267c3665eebb730d21b14090e99ad1fb6cd128cdaafca97fa5cf0",
+ "code_sha256": {
+  "index_calc.js": "abaffc8421d57a25995ed8b89cb526bb30022dfdd564ab33eccc7a8e30ac3547",
+  "weekly.js": "4b8392a02fa5b24db0a40f2cdc879bcea519376a60dede33f7a257595da4c55a",
+  "data_sources.js": "cf6b1144727f90d246290ace909880d67046cff34d060334db8084bc15b4813c",
+  "config.json": "29fe06be342a832bb381716064eb94e5504b6fbde2d1453f007844f335492fed"
+ },
+ "data_source": "Tiingo EOD (primary), Yahoo Finance (cross-check), FRED DTB3 (cash proxy before SGOV)",
+ "cross_check_issues_accepted": []
+}
