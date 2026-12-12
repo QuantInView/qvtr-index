@@ -28,7 +28,7 @@ One commit and one tag per week (`2026-W49-freeze`, `2026-W50`, ...). History is
 
 Rulebook and code hashes are in every manifest, so any change to either would show.
 
-The first 12 characters of each manifest hash also go up on TradingView every week (QuantInView).
+The first 12 characters of each manifest hash also go up on X every week (@QuantInView), each post pointing to the week before.
 
 Corrections, if any, get posted with the reason and the dates affected. Original values stay in the history.
 
