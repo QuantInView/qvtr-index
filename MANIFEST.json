@@ -1,16 +1,16 @@
 {
- "week": "2026-W50",
- "through": "2026-12-11",
- "generated_utc": "2026-12-12T13:08:46.383Z",
+ "week": "2026-W51",
+ "through": "2026-12-18",
+ "generated_utc": "2026-12-21T14:51:30.876Z",
  "status": "live",
  "public": {
-  "qvtr_daily.csv": "674978bd6ccdc1c642338f226f9e79d720f05a62e4931c86c267526e64f99a8d",
-  "cards/2026-W50.md": "fbf256113f31a24c3d2590aa23024063032fc88f0c65a355d02db6d1101f8fe7"
+  "qvtr_daily.csv": "b1f9e5103ce319fb0913467415fc4aef4a25aa5ddc4015cb2f387945d1ce5c70",
+  "cards/2026-W51.md": "ce5c76847a47745c792296a6dfbb80378ef43fe2fff4f67b0c2ecf5f7460df38"
  },
  "private_hashes": {
-  "qvtr_weights.csv": "976679ecfc4b277b8891a3d8d6e694758aaf0f2d08c86264a57d6a0a0da4f2c1",
-  "qvtr_events.csv": "8ec2a5d0844a45e58f9ab46e8a84f2259abfc93c10cfdfd6a671541b686f4aca",
-  "state.json": "780b9cc7d267f85307cd49777b411b0ca29cff90a3498398d0a64cd3d09ba347"
+  "qvtr_weights.csv": "f814d354ec7ab05437b11e6e723b20b34c2df7f4e6e6ba93d0e10f460018b44f",
+  "qvtr_events.csv": "754b962b327ce6bc8a99d7c65fb66852c0fc72ea607f24a73e01546bf16a9c2f",
+  "state.json": "85dd8c109427ce102fa883a40d2a446c3c6e5b1b9912962a51570aaba815763e"
  },
  "rulebook_sha256": "c07425082fc267c3665eebb730d21b14090e99ad1fb6cd128cdaafca97fa5cf0",
  "code_sha256": {
