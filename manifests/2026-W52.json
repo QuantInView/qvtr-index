@@ -1,0 +1,27 @@
+{
+ "week": "2026-W52",
+ "through": "2026-12-24",
+ "generated_utc": "2026-12-26T01:07:51.276Z",
+ "status": "live",
+ "public": {
+  "qvtr_daily.csv": "73a8bff2bc9c5037237b2d237d711b6aceeb76252a49a5dedc06ed18539ccedb",
+  "cards/2026-W52.md": "47595becb6f8554fd27f9653ccaf1259459e7c3f9647ea6845927935a4b5a665"
+ },
+ "private_hashes": {
+  "qvtr_weights.csv": "6c670094b791748d226c0aecb56bf229e0e504ad62bb892489a3002a9acdfde2",
+  "qvtr_events.csv": "c400667cfef4fbdf840ed88248126da3f7c391fa568b9061cc08328c1decac40",
+  "state.json": "917a5d5be7f7030b5bea0a0da518024c7e9534f15b04b0f1409b6b07f7b29195",
+  "source_checks/2026-W52.json": "02680a1dda407a3ca2ffea8f7cbb5ea24f60391950f519a447082de10537744d"
+ },
+ "rulebook_sha256": "c07425082fc267c3665eebb730d21b14090e99ad1fb6cd128cdaafca97fa5cf0",
+ "code_sha256": {
+  "index_calc.js": "abaffc8421d57a25995ed8b89cb526bb30022dfdd564ab33eccc7a8e30ac3547",
+  "weekly.js": "4b8392a02fa5b24db0a40f2cdc879bcea519376a60dede33f7a257595da4c55a",
+  "data_sources.js": "cf6b1144727f90d246290ace909880d67046cff34d060334db8084bc15b4813c",
+  "config.json": "29fe06be342a832bb381716064eb94e5504b6fbde2d1453f007844f335492fed"
+ },
+ "data_source": "Tiingo EOD (primary), Yahoo Finance (cross-check), FRED DTB3 (cash proxy before SGOV)",
+ "cross_check_issues_accepted": [
+  "2 source differences this week, both around fund distributions. Issuer data matched the primary source, so primary values were used. Details are in the private record."
+ ]
+}
